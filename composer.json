@@ -1,0 +1,46 @@
+{
+    "name": "jez500/web-scraper-for-laravel-proxies",
+    "version": "dev-main",
+    "description": "Proxy provider drivers for jez500/web-scraper-for-laravel.",
+    "type": "library",
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Jez500\\WebScraperForLaravelProxies\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Jez500\\WebScraperForLaravelProxies\\Tests\\": "tests/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Jeremy Graham",
+            "email": "web-scraper@jez.me",
+            "homepage": "https://jez.me",
+            "role": "Developer"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "jez500/web-scraper-for-laravel": "dev-master"
+    },
+    "require-dev": {
+        "laravel/pint": "^1.20",
+        "larastan/larastan": "^2.0",
+        "orchestra/testbench": "^9.9",
+        "phpunit/phpunit": "^11.5"
+    },
+    "scripts": {
+        "analyse": "vendor/bin/pint --test && vendor/bin/phpstan analyse",
+        "test": "vendor/bin/phpunit"
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Jez500\\WebScraperForLaravelProxies\\WebScraperProxiesServiceProvider"
+            ]
+        }
+    }
+}
