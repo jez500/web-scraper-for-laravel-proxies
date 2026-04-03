@@ -1,6 +1,5 @@
 {
     "name": "jez500/web-scraper-for-laravel-proxies",
-    "version": "dev-main",
     "description": "Proxy provider drivers for jez500/web-scraper-for-laravel.",
     "type": "library",
     "license": "MIT",
