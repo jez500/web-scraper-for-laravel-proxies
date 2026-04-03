@@ -4,8 +4,8 @@ namespace Jez500\WebScraperForLaravelProxies\Tests\Feature;
 
 use Illuminate\Support\Facades\Http;
 use Jez500\WebScraperForLaravel\WebScraperFactory;
-use Jez500\WebScraperForLaravelProxies\Drivers\OxylabsDriver;
 use Jez500\WebScraperForLaravelProxies\DriverRegistry;
+use Jez500\WebScraperForLaravelProxies\Drivers\OxylabsDriver;
 use Jez500\WebScraperForLaravelProxies\Tests\TestCase;
 
 class RegistersProxyDriversTest extends TestCase

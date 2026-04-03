@@ -62,6 +62,7 @@ class OxylabsDriver implements WebScraperDriverInterface
         foreach ($this->allowedOptions() as $option) {
             if (array_key_exists($option, $options)) {
                 $payload[$option] = $options[$option];
+
                 continue;
             }
 
